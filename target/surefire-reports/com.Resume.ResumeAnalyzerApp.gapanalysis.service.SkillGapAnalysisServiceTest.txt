@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.Resume.ResumeAnalyzerApp.gapanalysis.service.SkillGapAnalysisServiceTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.903 s -- in com.Resume.ResumeAnalyzerApp.gapanalysis.service.SkillGapAnalysisServiceTest

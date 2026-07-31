@@ -1,0 +1,124 @@
+{
+  "Summary": [
+    "summary",
+    "professional summary",
+    "career summary",
+    "objective",
+    "career objective",
+    "profile",
+    "about me",
+    "executive summary",
+    "professional profile"
+  ],
+  "Experience": [
+    "experience"
+  ],
+  "Projects": [
+    "projects",
+    "academic projects",
+    "personal projects",
+    "major projects",
+    "minor projects",
+    "capstone projects",
+    "project experience",
+    "key projects"
+  ],
+
+  "Skills": [
+    "skills",
+    "technical skills",
+    "technical expertise",
+    "core competencies",
+    "technology stack",
+    "core skills",
+    "competencies",
+    "key skills",
+    "technologies",
+    "programming languages",
+    "frameworks",
+    "databases",
+    "tools"
+  ],
+  "Soft Skills": [
+    "soft skills",
+    "interpersonal skills",
+    "behavioral skills"
+  ],
+  "Education": [
+    "education",
+    "academic background",
+    "academic qualifications",
+    "educational qualifications",
+    "academic qualification",
+    "qualifications"
+  ],
+  "Certifications": [
+    "certificates",
+    "certifications",
+    "certification",
+    "professional certifications",
+    "courses",
+    "licenses",
+    "training",
+    "completed courses"
+  ],
+  "Achievements": [
+    "achievements",
+    "awards",
+    "honors",
+    "honors & awards",
+    "accomplishments",
+    "recognitions",
+    "milestones"
+  ],
+  "Coding Profiles": [
+    "coding profiles",
+    "competitive programming",
+    "competitive coding",
+    "programming profiles",
+    "online judges",
+    "coding platforms",
+    "profiles"
+  ],
+  "Links": [
+    "links",
+    "social links",
+    "portfolio",
+    "online presence"
+  ],
+  "Extracurricular Activities": [
+    "extracurricular activities",
+    "extra curricular activities",
+    "activities",
+    "leadership & activities",
+    "leadership",
+    "volunteer work",
+    "community service",
+    "positions of responsibility",
+    "student clubs"
+  ],
+  "Publications": [
+    "publications",
+    "research papers",
+    "conference papers",
+    "journals",
+    "patents"
+  ],
+  "Languages": [
+    "languages",
+    "language proficiency",
+    "known languages"
+  ],
+  "Interests": [
+    "interests",
+    "hobbies",
+    "personal interests"
+  ],
+  "Personal Information": [
+    "personal information",
+    "contact",
+    "contact information",
+    "candidate information",
+    "about"
+  ]
+}

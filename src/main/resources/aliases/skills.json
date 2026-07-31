@@ -1,0 +1,77 @@
+{
+  "JavaScript": [
+    "javascript",
+    "js",
+    "java script"
+  ],
+  "Spring Boot": [
+    "spring boot",
+    "springboot",
+    "spring-boot"
+  ],
+  "Node.js": [
+    "node",
+    "nodejs",
+    "node.js"
+  ],
+  "PostgreSQL": [
+    "postgresql",
+    "postgres",
+    "postgre sql"
+  ],
+  "Kubernetes": [
+    "kubernetes",
+    "k8s"
+  ],
+  "Amazon Web Services": [
+    "aws",
+    "amazon web services"
+  ],
+  "React": [
+    "react",
+    "reactjs",
+    "react.js"
+  ],
+  "Apache Kafka": [
+    "kafka",
+    "apache kafka"
+  ],
+  "Redis": [
+    "redis"
+  ],
+  "Docker": [
+    "docker"
+  ],
+  "Database Management System": [
+    "dbms",
+    "database management system",
+    "database management systems",
+    "database managment system",
+    "database managment systems",
+    "data base management system"
+  ],
+  "Operating Systems": [
+    "os",
+    "operating system",
+    "operating systems"
+  ],
+  "Object-Oriented Programming": [
+    "oop",
+    "oops",
+    "object oriented programming",
+    "object-oriented programming"
+  ],
+  "Data Structures and Algorithms": [
+    "dsa",
+    "data structures and algorithms",
+    "data structures & algorithms",
+    "data structures",
+    "algorithms"
+  ],
+  "REST API": [
+    "rest api",
+    "rest apis",
+    "restful api",
+    "restful apis"
+  ]
+}

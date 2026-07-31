@@ -1,0 +1,23 @@
+{
+  "b.tech": "Bachelor of Technology",
+  "btech": "Bachelor of Technology",
+  "b.e": "Bachelor of Engineering",
+  "be": "Bachelor of Engineering",
+  "b.s": "Bachelor of Science",
+  "bs": "Bachelor of Science",
+  "bachelor of technology": "Bachelor of Technology",
+  "bachelor of engineering": "Bachelor of Engineering",
+  "bachelor of science": "Bachelor of Science",
+  "m.tech": "Master of Technology",
+  "mtech": "Master of Technology",
+  "m.e": "Master of Engineering",
+  "me": "Master of Engineering",
+  "m.s": "Master of Science",
+  "ms": "Master of Science",
+  "master of technology": "Master of Technology",
+  "master of engineering": "Master of Engineering",
+  "master of science": "Master of Science",
+  "ph.d": "Doctor of Philosophy",
+  "phd": "Doctor of Philosophy",
+  "doctor of philosophy": "Doctor of Philosophy"
+}

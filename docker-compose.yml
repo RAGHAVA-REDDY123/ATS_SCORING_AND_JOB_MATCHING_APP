@@ -1,0 +1,65 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: resume_analyzer_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_HOST: "%"
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-Raghava@143}
+      MYSQL_DATABASE: ${DB_NAME:-resume_analyzer}
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data_v3:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  redis:
+    image: redis:7-alpine
+    container_name: resume_analyzer_redis
+    restart: always
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: resume_analyzer_app
+    restart: always
+    ports:
+      - "8082:8082"
+    environment:
+      - DB_URL=jdbc:mysql://mysql:3306/${DB_NAME:-resume_analyzer}?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata
+      - DB_USERNAME=root
+      - DB_PASSWORD=${MYSQL_ROOT_PASSWORD:-Raghava@143}
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=${REDIS_PASSWORD:-}
+      - GROQ_API_KEY=${GROQ_API_KEY:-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}
+      - GROQ_BASE_URL=${GROQ_BASE_URL:-https://api.groq.com/openai/v1/chat/completions}
+      - GROQ_MODEL=${GROQ_MODEL:-llama-3.3-70b-versatile}
+      - JWT_SECRET=${JWT_SECRET:-resume-analyzer-super-secret-key-1234567890}
+    volumes:
+      - app_uploads:/app/uploads
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+volumes:
+  mysql_data_v3:
+    driver: local
+  app_uploads:
+    driver: local

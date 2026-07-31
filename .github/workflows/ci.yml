@@ -1,0 +1,41 @@
+name: Java CI with Maven & Docker Build
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+    branches:
+      - main
+      - master
+
+jobs:
+  build-and-test:
+    name: Build, Test & Package
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: 'maven'
+
+      - name: Run Maven Unit & Integration Tests
+        env:
+          GROQ_API_KEY: ci-test-dummy-groq-key
+          GROQ_BASE_URL: https://api.groq.com/openai/v1/chat/completions
+          GROQ_MODEL: llama-3.3-70b-versatile
+          JWT_SECRET: ci-super-secret-jwt-key-minimum-32-characters
+          MYSQL_ROOT_PASSWORD: ci-test-password
+          DB_PASSWORD: ci-test-password
+        run: mvn -B clean verify
+
+      - name: Build Application Docker Image
+        if: success()
+        run: docker build -t resume-analyzer-app:latest .
