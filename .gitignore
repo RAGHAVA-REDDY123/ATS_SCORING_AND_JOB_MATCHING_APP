@@ -1,0 +1,17 @@
+# Environment & Secret Files
+.env
+
+# Build Artifacts
+target/
+
+# IDE Configuration
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Uploads & Logs
+uploads/
+*.log
